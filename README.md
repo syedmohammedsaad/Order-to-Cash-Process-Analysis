@@ -23,6 +23,13 @@ python -m pip install pandas
 python src/analyze_o2c.py
 ```
 
+## Business Analyst project metadata
+
+**Short description:** End-to-end Order-to-Cash business analysis using synthetic data, Python and SQL. Explore process mapping, cycle time, late payments, disputes, KPIs, UAT and improvement recommendations.
+
+**Suggested GitHub topics:** `business-analysis`, `order-to-cash`, `o2c`, `process-analysis`, `process-improvement`, `sql`, `python`, `pandas`, `kpi-analysis`, `accounts-receivable`, `uat`, `business-analyst`
+
+## 
 ## KPIs
 Order-to-invoice days, invoice-to-payment days, end-to-end cycle time, paid-late rate, dispute rate and open order value proxy.
 
