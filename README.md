@@ -10,12 +10,12 @@ Where do orders spend time? How many payments are late or disputed? Which custom
 ## Lifecycle
 Order received → validation → fulfilment → invoice issued → payment received → cash application / closure.
 
-## Files
-- `data/o2c_transactions.csv` — sample synthetic records.
-- `src/analyze_o2c.py` — Python KPI calculations.
-- `sql/o2c_analysis.sql` — reporting queries.
-- `docs/process-map-and-findings.md` — process, KPI definitions and recommendations.
-- `docs/uat-test-cases.md` — reporting test scenarios.
+## Deliverables
+- [Synthetic O2C transaction dataset](data/o2c_transactions.csv) — sample order, invoice, payment and dispute records for analysis.
+- [Python analysis script](src/analyze_o2c.py) — calculates key order-to-cash performance metrics.
+- [SQL analysis queries](sql/o2c_analysis.sql) — reusable queries for operational reporting.
+- [Process map and findings](docs/process-map-and-findings.md) — lifecycle overview, KPI definitions, observations and improvement recommendations.
+- [UAT test cases](docs/uat-test-cases.md) — test scenarios to validate reporting logic and expected results.
 
 ## Run
 ```bash
