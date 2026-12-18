@@ -29,7 +29,6 @@ python src/analyze_o2c.py
 
 **Suggested GitHub topics:** `business-analysis`, `order-to-cash`, `o2c`, `process-analysis`, `process-improvement`, `sql`, `python`, `pandas`, `kpi-analysis`, `accounts-receivable`, `uat`, `business-analyst`
 
-## 
 ## KPIs
 Order-to-invoice days, invoice-to-payment days, end-to-end cycle time, paid-late rate, dispute rate and open order value proxy.
 
